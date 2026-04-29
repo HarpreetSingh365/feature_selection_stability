@@ -1,0 +1,581 @@
+lam = 0
+
+==============================
+PERTURBATION: BOOTSTRAP
+==============================
+
+--- MI ---
+Accuracy     : 0.5758
+#Features    : 6
+Features     : [2, 7, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.8339
+   Dice      : 0.9045
+   Overlap   : 0.9571
+   Kuncheva  : 0.8041
+   Nogueira  : 0.8860
+
+--- LASSO ---
+Accuracy     : 0.5582
+#Features    : 5
+Features     : [1, 2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.4848
+   Dice      : 0.6390
+   Overlap   : 0.7278
+   Kuncheva  : 0.4062
+   Nogueira  : 0.6720
+
+--- RF ---
+Accuracy     : 0.5341
+#Features    : 6
+Features     : [0, 3, 4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.8488
+   Dice      : 0.9143
+   Overlap   : 0.9545
+   Kuncheva  : 0.8287
+   Nogueira  : 0.9000
+
+--- XGB ---
+Accuracy     : 0.5330
+#Features    : 4
+Features     : [0, 2, 5, 11]
+Stability:
+   Jaccard   : 0.4690
+   Dice      : 0.6200
+   Overlap   : 0.6963
+   Kuncheva  : 0.3818
+   Nogueira  : 0.6600
+
+==============================
+PERTURBATION: SUBSAMPLE
+==============================
+
+--- MI ---
+Accuracy     : 0.5703
+#Features    : 7
+Features     : [2, 7, 8, 9, 10, 11, 12]
+Stability:
+   Jaccard   : 0.9714
+   Dice      : 0.9846
+   Overlap   : 1.0000
+   Kuncheva  : 0.9692
+   Nogueira  : 0.9820
+
+--- LASSO ---
+Accuracy     : 0.5714
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.7075
+   Dice      : 0.8154
+   Overlap   : 0.8667
+   Kuncheva  : 0.6996
+   Nogueira  : 0.8340
+
+--- RF ---
+Accuracy     : 0.5330
+#Features    : 6
+Features     : [0, 3, 4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.8595
+   Dice      : 0.9209
+   Overlap   : 0.9614
+   Kuncheva  : 0.8424
+   Nogueira  : 0.9080
+
+--- XGB ---
+Accuracy     : 0.5538
+#Features    : 5
+Features     : [0, 1, 2, 5, 11]
+Stability:
+   Jaccard   : 0.5443
+   Dice      : 0.6906
+   Overlap   : 0.7930
+   Kuncheva  : 0.4891
+   Nogueira  : 0.7180
+
+==============================
+PERTURBATION: NOISE
+==============================
+
+--- MI ---
+Accuracy     : 0.5703
+#Features    : 7
+Features     : [2, 7, 8, 9, 10, 11, 12]
+Stability:
+   Jaccard   : 1.0000
+   Dice      : 1.0000
+   Overlap   : 1.0000
+   Kuncheva  : 1.0000
+   Nogueira  : 1.0000
+
+--- LASSO ---
+Accuracy     : 0.5462
+#Features    : 5
+Features     : [2, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 1.0000
+   Dice      : 1.0000
+   Overlap   : 1.0000
+   Kuncheva  : 1.0000
+   Nogueira  : 1.0000
+
+--- RF ---
+Accuracy     : 0.5670
+#Features    : 7
+Features     : [2, 7, 8, 9, 10, 11, 12]
+Stability:
+   Jaccard   : 0.8952
+   Dice      : 0.9425
+   Overlap   : 0.9852
+   Kuncheva  : 0.8870
+   Nogueira  : 0.9340
+
+--- XGB ---
+Accuracy     : 0.5681
+#Features    : 4
+Features     : [2, 7, 11, 12]
+Stability:
+   Jaccard   : 0.5293
+   Dice      : 0.6782
+   Overlap   : 0.7441
+   Kuncheva  : 0.4424
+   Nogueira  : 0.6840
+
+==============================
+PERTURBATION: FEATURE_DROPOUT
+==============================
+
+--- MI ---
+Accuracy     : 0.5593
+#Features    : 7
+Features     : [2, 7, 8, 9, 10, 11, 12]
+Stability:
+   Jaccard   : 0.9095
+   Dice      : 0.9508
+   Overlap   : 1.0000
+   Kuncheva  : 0.8968
+   Nogueira  : 0.9400
+
+--- LASSO ---
+Accuracy     : 0.5440
+#Features    : 6
+Features     : [1, 2, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.6559
+   Dice      : 0.7782
+   Overlap   : 0.8563
+   Kuncheva  : 0.6209
+   Nogueira  : 0.7860
+
+--- RF ---
+Accuracy     : 0.5396
+#Features    : 5
+Features     : [0, 4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.7960
+   Dice      : 0.8828
+   Overlap   : 0.9413
+   Kuncheva  : 0.7796
+   Nogueira  : 0.8720
+
+--- XGB ---
+Accuracy     : 0.5571
+#Features    : 7
+Features     : [0, 1, 2, 5, 7, 9, 11]
+Stability:
+   Jaccard   : 0.5370
+   Dice      : 0.6828
+   Overlap   : 0.7575
+   Kuncheva  : 0.3728
+   Nogueira  : 0.6380
+
+lam = 0.15
+
+==============================
+PERTURBATION: BOOTSTRAP
+==============================
+
+--- MI ---
+Accuracy     : 0.5549
+#Features    : 6
+Features     : [2, 7, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.8063
+   Dice      : 0.8887
+   Overlap   : 0.9778
+   Kuncheva  : 0.7985
+   Nogueira  : 0.8840
+
+--- LASSO ---
+Accuracy     : 0.5319
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.4616
+   Dice      : 0.6097
+   Overlap   : 0.7026
+   Kuncheva  : 0.4159
+   Nogueira  : 0.7000
+
+--- RF ---
+Accuracy     : 0.5297
+#Features    : 5
+Features     : [0, 4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.8000
+   Dice      : 0.8848
+   Overlap   : 0.9677
+   Kuncheva  : 0.7829
+   Nogueira  : 0.8740
+
+--- XGB ---
+Accuracy     : 0.5319
+#Features    : 7
+Features     : [0, 1, 2, 5, 7, 9, 11]
+Stability:
+   Jaccard   : 0.4589
+   Dice      : 0.6071
+   Overlap   : 0.6837
+   Kuncheva  : 0.2905
+   Nogueira  : 0.5940
+
+==============================
+PERTURBATION: SUBSAMPLE
+==============================
+
+--- MI ---
+Accuracy     : 0.5626
+#Features    : 7
+Features     : [2, 7, 8, 9, 10, 11, 12]
+Stability:
+   Jaccard   : 0.8316
+   Dice      : 0.9040
+   Overlap   : 0.9767
+   Kuncheva  : 0.8143
+   Nogueira  : 0.8920
+
+--- LASSO ---
+Accuracy     : 0.5330
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.5818
+   Dice      : 0.7127
+   Overlap   : 0.8385
+   Kuncheva  : 0.5820
+   Nogueira  : 0.7920
+
+--- RF ---
+Accuracy     : 0.4989
+#Features    : 6
+Features     : [0, 3, 4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.9222
+   Dice      : 0.9576
+   Overlap   : 1.0000
+   Kuncheva  : 0.9265
+   Nogueira  : 0.9580
+
+--- XGB ---
+Accuracy     : 0.5396
+#Features    : 5
+Features     : [0, 1, 2, 5, 11]
+Stability:
+   Jaccard   : 0.5311
+   Dice      : 0.6816
+   Overlap   : 0.7267
+   Kuncheva  : 0.4554
+   Nogueira  : 0.6920
+
+==============================
+PERTURBATION: NOISE
+==============================
+
+--- MI ---
+Accuracy     : 0.5593
+#Features    : 6
+Features     : [2, 7, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.9238
+   Dice      : 0.9590
+   Overlap   : 1.0000
+   Kuncheva  : 0.9179
+   Nogueira  : 0.9520
+
+--- LASSO ---
+Accuracy     : 0.5560
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.9067
+   Dice      : 0.9481
+   Overlap   : 1.0000
+   Kuncheva  : 0.9207
+   Nogueira  : 0.9580
+
+--- RF ---
+Accuracy     : 0.5593
+#Features    : 5
+Features     : [2, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.7815
+   Dice      : 0.8722
+   Overlap   : 0.9481
+   Kuncheva  : 0.7731
+   Nogueira  : 0.8700
+
+--- XGB ---
+Accuracy     : 0.5604
+#Features    : 3
+Features     : [2, 11, 12]
+Stability:
+   Jaccard   : 0.5261
+   Dice      : 0.6785
+   Overlap   : 0.8115
+   Kuncheva  : 0.5004
+   Nogueira  : 0.7360
+
+==============================
+PERTURBATION: FEATURE_DROPOUT
+==============================
+
+--- MI ---
+Accuracy     : 0.5560
+#Features    : 6
+Features     : [2, 7, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.8940
+   Dice      : 0.9401
+   Overlap   : 0.9672
+   Kuncheva  : 0.8834
+   Nogueira  : 0.9320
+
+--- LASSO ---
+Accuracy     : 0.5626
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.6378
+   Dice      : 0.7604
+   Overlap   : 0.8256
+   Kuncheva  : 0.6288
+   Nogueira  : 0.8020
+
+--- RF ---
+Accuracy     : 0.5077
+#Features    : 5
+Features     : [0, 4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.8331
+   Dice      : 0.9052
+   Overlap   : 0.9704
+   Kuncheva  : 0.8270
+   Nogueira  : 0.9000
+
+--- XGB ---
+Accuracy     : 0.5341
+#Features    : 4
+Features     : [2, 7, 9, 11]
+Stability:
+   Jaccard   : 0.4277
+   Dice      : 0.5868
+   Overlap   : 0.6959
+   Kuncheva  : 0.3126
+   Nogueira  : 0.6200
+
+lam = 0.30
+
+==============================
+PERTURBATION: BOOTSTRAP
+==============================
+
+--- MI ---
+Accuracy     : 0.5703
+#Features    : 5
+Features     : [2, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.7222
+   Dice      : 0.8289
+   Overlap   : 0.9496
+   Kuncheva  : 0.7198
+   Nogueira  : 0.8460
+
+--- LASSO ---
+Accuracy     : 0.5505
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.4983
+   Dice      : 0.6382
+   Overlap   : 0.7130
+   Kuncheva  : 0.4955
+   Nogueira  : 0.7620
+
+--- RF ---
+Accuracy     : 0.5022
+#Features    : 5
+Features     : [0, 4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.8493
+   Dice      : 0.9133
+   Overlap   : 1.0000
+   Kuncheva  : 0.8535
+   Nogueira  : 0.9180
+
+--- XGB ---
+Accuracy     : 0.5341
+#Features    : 3
+Features     : [2, 5, 11]
+Stability:
+   Jaccard   : 0.4384
+   Dice      : 0.5876
+   Overlap   : 0.7041
+   Kuncheva  : 0.3490
+   Nogueira  : 0.6520
+
+==============================
+PERTURBATION: SUBSAMPLE
+==============================
+
+--- MI ---
+Accuracy     : 0.5560
+#Features    : 6
+Features     : [2, 7, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.8055
+   Dice      : 0.8859
+   Overlap   : 0.9726
+   Kuncheva  : 0.8078
+   Nogueira  : 0.8920
+
+--- LASSO ---
+Accuracy     : 0.5462
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.6135
+   Dice      : 0.7394
+   Overlap   : 0.8593
+   Kuncheva  : 0.6326
+   Nogueira  : 0.8240
+
+--- RF ---
+Accuracy     : 0.4802
+#Features    : 5
+Features     : [0, 4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.9600
+   Dice      : 0.9778
+   Overlap   : 1.0000
+   Kuncheva  : 0.9660
+   Nogueira  : 0.9820
+
+--- XGB ---
+Accuracy     : 0.5418
+#Features    : 3
+Features     : [2, 5, 11]
+Stability:
+   Jaccard   : 0.4325
+   Dice      : 0.5860
+   Overlap   : 0.6793
+   Kuncheva  : 0.4085
+   Nogueira  : 0.7120
+
+==============================
+PERTURBATION: NOISE
+==============================
+
+--- MI ---
+Accuracy     : 0.5703
+#Features    : 6
+Features     : [2, 7, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 1.0000
+   Dice      : 1.0000
+   Overlap   : 1.0000
+   Kuncheva  : 1.0000
+   Nogueira  : 1.0000
+
+--- LASSO ---
+Accuracy     : 0.5571
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 1.0000
+   Dice      : 1.0000
+   Overlap   : 1.0000
+   Kuncheva  : 1.0000
+   Nogueira  : 1.0000
+
+--- RF ---
+Accuracy     : 0.5648
+#Features    : 4
+Features     : [2, 8, 11, 12]
+Stability:
+   Jaccard   : 0.7537
+   Dice      : 0.8521
+   Overlap   : 0.9189
+   Kuncheva  : 0.7646
+   Nogueira  : 0.8720
+
+--- XGB ---
+Accuracy     : 0.5637
+#Features    : 2
+Features     : [2, 11]
+Stability:
+   Jaccard   : 0.5937
+   Dice      : 0.7280
+   Overlap   : 0.7926
+   Kuncheva  : 0.6300
+   Nogueira  : 0.8320
+
+==============================
+PERTURBATION: FEATURE_DROPOUT
+==============================
+
+--- MI ---
+Accuracy     : 0.5527
+#Features    : 5
+Features     : [2, 8, 9, 11, 12]
+Stability:
+   Jaccard   : 0.8252
+   Dice      : 0.8999
+   Overlap   : 0.9644
+   Kuncheva  : 0.8349
+   Nogueira  : 0.9080
+
+--- LASSO ---
+Accuracy     : 0.5505
+#Features    : 4
+Features     : [2, 9, 11, 12]
+Stability:
+   Jaccard   : 0.6159
+   Dice      : 0.7442
+   Overlap   : 0.8463
+   Kuncheva  : 0.6403
+   Nogueira  : 0.8280
+
+--- RF ---
+Accuracy     : 0.5110
+#Features    : 4
+Features     : [4, 7, 9, 11]
+Stability:
+   Jaccard   : 0.8563
+   Dice      : 0.9185
+   Overlap   : 0.9778
+   Kuncheva  : 0.8733
+   Nogueira  : 0.9320
+
+--- XGB ---
+Accuracy     : 0.5637
+#Features    : 3
+Features     : [0, 2, 11]
+Stability:
+   Jaccard   : 0.4997
+   Dice      : 0.6493
+   Overlap   : 0.7437
+   Kuncheva  : 0.4728
+   Nogueira  : 0.7280
